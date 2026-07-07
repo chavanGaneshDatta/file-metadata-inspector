@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Metadata Extractor</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- EXIF.js -->
+    <script src="https://cdn.jsdelivr.net/npm/exif-js"></script>
+
+    <!-- PDF.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>📁 File Metadata Extractor</h1>
+        <p class="subtitle">
+            Upload an Image or PDF to view its metadata and EXIF information.
+        </p>
+
+        <!-- Upload Section -->
+        <div class="upload-box">
+            <input
+                type="file"
+                id="fileInput"
+                accept="image/*,.pdf"
+            >
+        </div>
+
+        <!-- Preview Section -->
+        <div class="preview-section">
+
+            <img
+                id="imagePreview"
+                src=""
+                alt="Image Preview"
+                hidden
+            >
+
+            <canvas
+                id="pdfCanvas"
+                hidden>
+            </canvas>
+
+        </div>
+
+        <!-- General Metadata -->
+        <div class="card">
+
+            <h2>General Metadata</h2>
+
+            <table class="metadata-table">
+
+                <tr>
+                    <th>File Name</th>
+                    <td id="fileName">-</td>
+                </tr>
+
+                <tr>
+                    <th>File Size</th>
+                    <td id="fileSize">-</td>
+                </tr>
+
+                <tr>
+                    <th>MIME Type</th>
+                    <td id="mimeType">-</td>
+                </tr>
+
+                <tr>
+                    <th>Last Modified</th>
+                    <td id="lastModified">-</td>
+                </tr>
+
+                <tr>
+                    <th>Dimensions</th>
+                    <td id="dimensions">-</td>
+                </tr>
+
+                <tr>
+                    <th>PDF Pages</th>
+                    <td id="pdfPages">-</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+        <!-- EXIF Metadata -->
+        <div class="card">
+
+            <h2>EXIF Metadata</h2>
+
+            <table class="metadata-table">
+
+                <tr>
+                    <th>Camera Make</th>
+                    <td id="cameraMake">-</td>
+                </tr>
+
+                <tr>
+                    <th>Camera Model</th>
+                    <td id="cameraModel">-</td>
+                </tr>
+
+                <tr>
+                    <th>Date Taken</th>
+                    <td id="dateTaken">-</td>
+                </tr>
+
+                <tr>
+                    <th>GPS Latitude</th>
+                    <td id="gpsLat">-</td>
+                </tr>
+
+                <tr>
+                    <th>GPS Longitude</th>
+                    <td id="gpsLong">-</td>
+                </tr>
+
+                <tr>
+                    <th>ISO</th>
+                    <td id="iso">-</td>
+                </tr>
+
+                <tr>
+                    <th>Exposure Time</th>
+                    <td id="exposure">-</td>
+                </tr>
+
+                <tr>
+                    <th>F Number</th>
+                    <td id="fNumber">-</td>
+                </tr>
+
+                <tr>
+                    <th>Flash</th>
+                    <td id="flash">-</td>
+                </tr>
+
+                <tr>
+                    <th>Focal Length</th>
+                    <td id="focalLength">-</td>
+                </tr>
+
+                <tr>
+                    <th>Orientation</th>
+                    <td id="orientation">-</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

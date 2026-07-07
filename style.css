@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f3f6fb;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 40px 15px;
+    color: #333;
+}
+
+.container {
+    width: 100%;
+    max-width: 900px;
+}
+
+h1 {
+    text-align: center;
+    color: #1f4b99;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.upload-box {
+    background: white;
+    border: 2px dashed #3b82f6;
+    border-radius: 12px;
+    padding: 35px;
+    text-align: center;
+    margin-bottom: 25px;
+    transition: .3s;
+}
+
+.upload-box:hover {
+    border-color: #2563eb;
+}
+
+.upload-box input[type="file"] {
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.preview-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+#imagePreview,
+#pdfCanvas {
+    max-width: 100%;
+    max-height: 450px;
+    border-radius: 10px;
+    border: 2px solid #ddd;
+    box-shadow: 0 4px 10px rgba(0,0,0,.15);
+}
+
+.card {
+    background: white;
+    margin-bottom: 25px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+}
+
+.card h2 {
+    color: #2563eb;
+    margin-bottom: 18px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+.metadata-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.metadata-table th,
+.metadata-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.metadata-table th {
+    width: 35%;
+    background: #f5f8ff;
+}
+
+.metadata-table tr:nth-child(even) {
+    background: #fafafa;
+}
+
+.metadata-table td {
+    word-break: break-word;
+}
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 20px 10px;
+    }
+
+    .upload-box {
+        padding: 25px 15px;
+    }
+
+    .metadata-table th,
+    .metadata-table td {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+}
